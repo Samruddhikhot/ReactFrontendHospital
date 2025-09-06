@@ -1,0 +1,114 @@
+.appointment-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Appointment content */
+.appointment-page {
+  flex: 1;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  text-align: center;
+}
+
+
+
+.appointment-page {
+  /* margin-left: 220px; space for sidebar */
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.appointment-page h2 {
+  margin-bottom: 20px;
+}
+
+/* Appointment Form */
+.appointment-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  border-radius: 5px;
+}
+
+.appointment-form input,
+.appointment-form select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  min-width: 150px;
+}
+
+.appointment-form button {
+  padding: 8px 15px;
+  background-color: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.appointment-form button:hover {
+  background-color: #3498db;
+}
+
+/* Table */
+.appointment-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.appointment-table th, 
+.appointment-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.appointment-table th {
+  background-color: #2980b9;
+  color: #fff;
+}
+
+.appointment-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.appointment-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Action buttons in table */
+.appointment-table button:first-child {
+  background-color: #27ae60; /* Edit */
+  color: #fff;
+}
+
+.appointment-table button:first-child:hover {
+  background-color: #2ecc71;
+}
+
+.appointment-table button:last-child {
+  background-color: #c0392b; /* Delete */
+  color: #fff;
+}
+
+.appointment-table button:last-child:hover {
+  background-color: #e74c3c;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}

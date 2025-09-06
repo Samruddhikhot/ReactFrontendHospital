@@ -1,0 +1,34 @@
+.admin-sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #95aac0;
+  padding: 20px;
+  border-right: 1px solid #ffffff;
+ /* Gradient background: dark top → light bottom */
+  background: linear-gradient(to bottom, #3c546b, #ffffff);
+
+}
+.admin-sidebar h2 {
+  margin-bottom: 1rem;
+  font-size: 18px;
+}
+
+.admin-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-sidebar li {
+  margin: 10px 0;
+}
+
+.admin-sidebar a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.admin-sidebar a.active {
+  color: #007bff;
+  font-weight: bold;
+}

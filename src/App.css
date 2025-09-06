@@ -1,0 +1,16 @@
+/* App-level custom tweaks */
+.navbar-brand img {
+  height: 40px;
+  width: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.emergency-btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+}
+.emergency-btn:hover {
+  background-color: #bb2d3b;
+  color: #fff;
+}

@@ -1,0 +1,89 @@
+/* Global resets & helpers */
+:root {
+  --uhc-primary: #0d6efd; /* Bootstrap primary blue */
+  --uhc-dark: #0b2239;
+  --uhc-light: #f8fbff;
+  --uhc-accent: #198754; /* green for accents where needed */
+  --uhc-danger: #dc3545;
+}
+
+body {
+  background-color: #ffffff; /* blue & white scheme */
+  color: #0b2239;
+}
+
+a {
+  text-decoration: none;
+  color: var(--uhc-primary);
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: var(--uhc-primary);
+}
+
+.btn-primary {
+  background-color: var(--uhc-primary);
+  border-color: var(--uhc-primary);
+}
+
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1030;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 290px;
+  height: 100%;
+  background: #ffffff;
+  box-shadow: rgba(0, 0, 0, 0.15) 4px 0 12px;
+  z-index: 1040;
+  transform: translateX(-100%);
+  transition: transform 0.25s ease-in-out;
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.hero {
+  position: relative;
+  color: #0b2239;
+  min-height: 360px;
+  background-size: cover;
+  background-position: center;
+  background-color: var(--uhc-light);
+}
+
+.hero .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.hero .hero-content {
+  position: relative;
+  padding: 2rem 0;
+}
+
+.footer {
+  background: var(--uhc-dark);
+  color: #fff;
+}
+
+.footer a {
+  color: #9fcdff; /* light blue link in dark footer */
+}
+
+.section-safe-bottom {
+  padding-bottom: 3rem; /* ensure content never collides with footer */
+}
+
+.card-click {
+  cursor: pointer;
+}

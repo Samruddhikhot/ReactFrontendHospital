@@ -1,0 +1,115 @@
+/* General Page */
+.patient-page {
+  max-width: 1000px;
+  margin: 30px auto;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+.patient-page h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2f3640;
+}
+
+/* Form */
+.patient-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.patient-form input,
+.patient-form select {
+  flex: 1 1 200px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.form-buttons button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.form-buttons button:hover {
+  opacity: 0.9;
+}
+
+.cancel-btn {
+  background-color: #e84118;
+  color: #fff;
+}
+
+.form-buttons button:not(.cancel-btn) {
+  background-color: #00a8ff;
+  color: #fff;
+}
+
+/* Table */
+.patient-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.patient-table th,
+.patient-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.patient-table th {
+  background-color: #00a8ff;
+  color: #fff;
+}
+
+.patient-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.edit-btn {
+  background-color: #4cd137;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #e84118;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.no-data {
+  text-align: center;
+  color: #555;
+  font-style: italic;
+}

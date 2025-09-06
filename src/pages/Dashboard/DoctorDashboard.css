@@ -1,0 +1,151 @@
+/* DoctorDashboard.css */
+
+*{
+    color: black;
+}
+/* Overall dashboard */
+.doctor-dashboard {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #62d2e3, #4db6ac);
+  color: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 30px;
+  margin: 0;
+}
+
+header p {
+  margin: 5px 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Sections */
+section {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Section headings */
+section h2 {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #62d2e3;
+  padding-bottom: 5px;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  table-layout: fixed;
+}
+
+table th, table td {
+  padding: 12px 15px;
+  text-align: left;
+  word-wrap: break-word;
+}
+
+/* Table header */
+table th {
+  background-color: #4db6ac;
+  color: #000000;
+  font-weight: 600;
+  border: none;
+  text-transform: uppercase;
+}
+
+/* Table rows */
+table tr:nth-child(even) {
+  background-color: #f7f9fb;
+}
+
+table tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+table tr:hover {
+  background-color: #e0f7fa;
+  transform: scale(1.01);
+  transition: all 0.2s;
+}
+
+/* Highlight upcoming appointments */
+.upcoming {
+  background-color: #fff3e0 !important;
+  font-weight: bold;
+  color: #e65100;
+}
+
+/* Inputs and buttons */
+input[type="text"], select {
+  padding: 10px 12px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #4db6ac;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #3a9d8f;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section {
+    padding: 15px;
+  }
+
+  table th, table td {
+    padding: 8px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  input, select, button {
+    width: 100%;
+    margin-right: 0;
+  }
+}

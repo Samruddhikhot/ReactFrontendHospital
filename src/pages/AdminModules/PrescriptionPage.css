@@ -1,0 +1,76 @@
+/* Reuse page layout */
+.page-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f2f5;
+}
+
+
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+.prescription-page h2 {
+  margin-bottom: 20px;
+  color: #2f3640;
+  text-align: center; 
+}
+
+/* Table */
+.prescription-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.prescription-table th,
+.prescription-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.prescription-table th {
+  background-color: #00a8ff;
+  color: #fff;
+}
+
+.prescription-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Buttons */
+.pdf-btn {
+  background-color: #9c88ff;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.pdf-btn:hover {
+  background-color: #7f67e0;
+}
+
+.no-data {
+  text-align: center;
+  color: #555;
+  font-style: italic;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .page-container {
+    flex-direction: column;
+  }
+  
+  
+}

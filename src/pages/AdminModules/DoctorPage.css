@@ -1,0 +1,102 @@
+/* General Page Layout */
+.page-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f2f5;
+}
+
+
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Doctor Page */
+.doctor-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #333;
+}
+
+.doctor-page h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2f3640;
+}
+
+/* Form */
+.doctor-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Table */
+.doctor-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.doctor-table th,
+.doctor-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.doctor-table th {
+  background-color: #00a8ff;
+  color: #fff;
+}
+
+.doctor-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Buttons */
+.edit-btn {
+  background-color: #4cd137;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #e84118;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+/* No data */
+.no-data {
+  text-align: center;
+  color: #555;
+  font-style: italic;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .page-container {
+    flex-direction: column;
+  }
+  
+  
+}
